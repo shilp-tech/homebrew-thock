@@ -1,6 +1,6 @@
 cask "thock" do
-  version "1.0.0"
-  sha256 "87912184ca27b0602211f54961204e0b37d1018d77058cb7cccffce6c69a7135"
+  version "1.0.1"
+  sha256 "bf3e6daa2802af9a01d3cbdcc207c3d863229db11b2c0caab6e00fd6bf5a0ea7"
 
   url "https://github.com/shilp-tech/thock/releases/download/v#{version}/Thock-#{version}.zip"
   name "Thock"
