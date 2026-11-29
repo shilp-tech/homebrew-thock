@@ -5,7 +5,7 @@ cask "thock" do
   url "https://github.com/shilp-tech/thock/releases/download/v#{version}/Thock-#{version}.zip"
   name "Thock"
   desc "Mechanical keyboard sounds for the keyboard you already have"
-  homepage "https://github.com/shilp-tech/thock"
+  homepage "https://thock-mac.vercel.app"
 
   depends_on macos: ">= :ventura"
 
