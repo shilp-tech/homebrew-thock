@@ -5,17 +5,16 @@ cask "thock" do
   url "https://github.com/shilp-tech/thock/releases/download/v#{version}/Thock-#{version}.zip"
   name "Thock"
   desc "Mechanical keyboard sounds for the keyboard you already have"
-  homepage "https://thock-mac.vercel.app"
+  homepage "https://thock-mac.vercel.app/"
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "Thock.app"
 
   # Thock is not notarized; clear the download quarantine flag so it opens normally.
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args: ["-dr", "com.apple.quarantine", "#{appdir}/Thock.app"],
-                   sudo: false
+  postflight_steps do
+    run "/usr/bin/xattr",
+        args: ["-dr", "com.apple.quarantine", "{{appdir}}/Thock.app"]
   end
 
   uninstall quit: "io.github.shilp-tech.thock"
